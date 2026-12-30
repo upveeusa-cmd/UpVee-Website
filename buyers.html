@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Import your vehicle from the USA to Ghana with UpVee. You choose the car. We find it, vet it, ship it, clear it, and deliver it to you.">
+  <title>Import Your Vehicle | UpVee USA - Ghana</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .buyer-banner { width: 100%; line-height: 0; background: #101010; }
+    .buyer-banner img { width: 100%; height: auto; object-fit: contain; object-position: center; display: block; }
+    .buyer-hero { padding: 72px 8% 60px; background: #101010; color: #ffffff; text-align: center; }
+    .buyer-hero h1 { max-width: 820px; margin: 14px auto 16px; font-size: 42px; line-height: 1.15; }
+    .buyer-hero p { max-width: 700px; margin: 0 auto 18px; color: #d6d6d6; font-size: 17px; line-height: 1.7; }
+    .buyer-hero .hero-note { margin-top: 18px; color: #c9a34a; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; }
+    .buyer-steps { padding: 70px 8%; background: #ffffff; }
+    .buyer-steps-heading { max-width: 760px; margin: 0 auto 36px; text-align: center; }
+    .buyer-steps-heading h2 { margin: 10px 0 12px; }
+    .buyer-steps-heading p { color: #686868; line-height: 1.7; }
+    .steps-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; max-width: 1180px; margin: 0 auto; }
+    .step-card { padding: 24px 20px; background: #f4f4f2; border-top: 3px solid #c9a34a; min-height: 210px; }
+    .step-card span { display: inline-block; margin-bottom: 16px; color: #b18a34; font-size: 12px; font-weight: 700; letter-spacing: 2px; }
+    .step-card h3 { margin: 0 0 10px; font-size: 17px; line-height: 1.35; }
+    .step-card p { margin: 0; color: #686868; font-size: 14px; line-height: 1.7; }
+    .buyer-cost { padding: 64px 8%; background: #f4f4f2; }
+    .buyer-cost-inner { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    .buyer-cost h2 { margin: 10px 0 14px; }
+    .buyer-cost p, .buyer-cost li { color: #444; font-size: 15px; line-height: 1.7; }
+    .buyer-cost ul { margin: 16px 0 0; padding-left: 18px; }
+    .buyer-cost li { margin-bottom: 10px; }
+    .buyer-cost .trust-box { padding: 26px; background: #ffffff; border-top: 3px solid #c9a34a; }
+    .buyer-cost .trust-box h3 { margin: 0 0 10px; }
+    .buyer-form-section { padding: 70px 8%; background: #101010; color: #fff; }
+    .buyer-form-wrap { max-width: 760px; margin: 0 auto; }
+    .buyer-form-wrap h2 { margin: 10px 0 12px; text-align: center; }
+    .buyer-form-wrap > p { color: #d6d6d6; text-align: center; line-height: 1.7; margin-bottom: 32px; }
+    .buyer-form { display: grid; gap: 16px; }
+    .buyer-form label { display: block; margin-bottom: 6px; font-size: 13px; font-weight: 700; letter-spacing: 1px; color: #c9a34a; }
+    .buyer-form input, .buyer-form select, .buyer-form textarea { width: 100%; padding: 14px; border: 1px solid #333; background: #1c1c1c; color: #fff; font-size: 15px; box-sizing: border-box; }
+    .buyer-form input::placeholder, .buyer-form textarea::placeholder { color: #888; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-note { text-align: center; color: #aaa; font-size: 13px; line-height: 1.6; margin-top: 6px; }
+    .quick-confirm { display: none; text-align: center; color: #4ade80; font-size: 14px; font-weight: 600; margin-top: 4px; }
+    .receipt-box { display: none; padding: 22px; background: #1c1c1c; border-top: 3px solid #c9a34a; margin-top: 12px; }
+    .receipt-box h3 { margin: 0 0 12px; color: #c9a34a; font-size: 18px; }
+    .receipt-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; color: #e5e5e5; font-size: 14px; }
+    .receipt-list strong { color: #c9a34a; }
+    .confirmation-box { display: none; padding: 28px; background: #1c1c1c; border-top: 3px solid #c9a34a; text-align: center; margin-bottom: 24px; }
+    .confirmation-box h3 { margin: 0 0 10px; color: #c9a34a; font-size: 20px; }
+    .confirmation-box p { margin: 0; color: #d6d6d6; font-size: 15px; line-height: 1.7; }
+    .color-other-wrap { display: none; }
+    @media (max-width: 900px) {
+      .steps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .buyer-cost-inner { grid-template-columns: 1fr; }
+      .buyer-hero h1 { font-size: 32px; }
+    }
+    @media (max-width: 700px) {
+      .buyer-banner img { height: auto; }
+    }
+    @media (max-width: 560px) {
+      .steps-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .buyer-hero, .buyer-steps, .buyer-cost, .buyer-form-section { padding-left: 6%; padding-right: 6%; }
+    }
+  </style>
+</head>
+<body>
+<header class="header">
+  <div class="header-brand">
+    <a href="index.html" class="brand"><img src="images/logo.png" alt="UpVee Gold Globe Logo"></a>
+    <div class="brand-identity">
+      <h1>UPVEE USA LLC</h1>
+      <h2><a href="upvglobal.html">UPVEE GLOBAL LOGISTICS LTD.</a></h2>
+      <p>UNITED STATES • GHANA</p>
+    </div>
+  </div>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="trade.html">Vortex Model</a>
+    <a href="pilot.html">Commercial Pilot</a>
+    <a href="about.html">About Us</a>
+    <a href="buyers.html">Buyers</a>
+     <a href="careers.html">Careers</a>
+    <a href="investors.html" class="investor-link">Investors</a>
+    <a href="mailto:info@upveeusa.com" class="contact-link">Contact</a>
+  </nav>
+</header>
+<main>
+  <div class="buyer-banner">
+    <img src="images/import.jpg" alt="Import your vehicle from the USA to Ghana with UpVee">
+  </div>
+  <section class="buyer-hero">
+    <p class="eyebrow">UNITED STATES • GHANA</p>
+    <h1>Import Your Dream Vehicle From The USA To Ghana.</h1>
+    <p>You choose the car. We find it, check it, ship it, clear it, and deliver it to you. No inventory held. No hidden markups. No guesswork.</p>
+    <a href="#start-request" class="gold-button">START MY VEHICLE REQUEST</a>
+    <p class="hero-note">UPVEE USA • UPVEE GLOBAL LOGISTICS</p>
+  </section>
+  <section class="buyer-steps">
+    <div class="buyer-steps-heading">
+      <p class="eyebrow dark">HOW IT WORKS</p>
+      <h2>From U.S. Lot To Your Door In Ghana</h2>
+      <p>One coordinated process. Your vehicle moves through 5 clear steps — and you know where it is at every step.</p>
+    </div>
+    <div class="steps-grid">
+      <article class="step-card"><span>STEP 01</span><h3>We Find &amp; Vet The Vehicle</h3><p>We locate your vehicle in the U.S., verify its history, and inspect it before you commit.</p></article>
+      <article class="step-card"><span>STEP 02</span><h3>Direct Purchase &amp; U.S. Transport</h3><p>We purchase directly for your order and handle U.S. inland transport to the port.</p></article>
+      <article class="step-card"><span>STEP 03</span><h3>Export &amp; Ocean Shipping</h3><p>We manage export documentation and ocean freight from the U.S. to Ghana.</p></article>
+      <article class="step-card"><span>STEP 04</span><h3>Ghana Clearance</h3><p>UpVee Global coordinates port clearance, duties, and compliance in Ghana.</p></article>
+      <article class="step-card"><span>STEP 05</span><h3>Delivery To You</h3><p>Your vehicle is delivered to you in Ghana — inspected, cleared, and ready.</p></article>
+    </div>
+  </section>
+  <section class="buyer-cost">
+    <div class="buyer-cost-inner">
+      <div>
+        <p class="eyebrow dark">TRANSPARENT PRICING</p>
+        <h2>What You Pay For</h2>
+        <p>You pay for your actual vehicle and your actual costs — nothing hidden.</p>
+        <ul>
+          <li><strong>Vehicle Purchase Price</strong> — Direct / Escrow</li>
+          <li><strong>U.S. Inland &amp; Ocean Shipping</strong></li>
+          <li><strong>Ghana Duties &amp; Port Charges</strong></li>
+          <li><strong>UpVee Sourcing &amp; Logistics Fee</strong></li>
+        </ul>
+      </div>
+      <div class="trust-box">
+        <h3>Why Buyers Trust UpVee</h3>
+        <p>We don't hold inventory and hope someone buys it. We source to <strong>your order</strong>. That means the car we find is the car you asked for — checked before you pay for it, tracked until it reaches you.</p>
+        <p style="margin-top:14px;"><strong>No hidden markups.<br>No dealer inventory.<br>No guesswork.</strong></p>
+      </div>
+    </div>
+  </section>
+  <section class="buyer-form-section" id="start-request">
+    <div class="buyer-form-wrap">
+      <p class="eyebrow">START HERE</p>
+      <h2>Start My Vehicle Request</h2>
+      <p>Tell us what you want. We will review your request, find matching vehicles in the U.S., and send you a clear landed-cost quote before you commit.</p>
+      <div id="form-confirmation" class="confirmation-box">
+        <h3>Vehicle Request Received</h3>
+        <p>Thank you for contacting UpVee USA &amp; UpVee Global Logistics. An automated confirmation has been sent to your email, and our sourcing team will reach out via WhatsApp or email with your landed-cost quote.</p>
+      </div>
+      <form id="buyerRequestForm" class="buyer-form" action="https://formsubmit.co/info@upveeusa.com" method="POST">
+        <input type="hidden" name="_subject" value="New UpVee Buyer Vehicle Request">
+        <input type="hidden" id="autoresponseField" name="_autoresponse" value="Thank you for submitting your vehicle request to UpVee USA & UpVee Global Logistics. We have received your specifications and will review matching U.S. inventory to send you a clear landed-cost quote shortly.">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://www.upveeusa.com/buyers.html?submitted=true#start-request">
+        <div class="form-row">
+          <div><label for="name">YOUR NAME *</label><input type="text" id="name" name="Name" placeholder="Full name" required></div>
+          <div><label for="email">EMAIL ADDRESS (FOR AUTO-REPLY) *</label><input type="email" id="email" name="email" placeholder="you@example.com" required></div>
+        </div>
+        <div class="form-row">
+          <div><label for="whatsapp">WHATSAPP NUMBER *</label><input type="tel" id="whatsapp" name="WhatsApp" placeholder="+233 ..." required></div>
+          <div>
+            <label for="vehicleCondition">VEHICLE CONDITION *</label>
+            <select id="vehicleCondition" name="Vehicle Condition" required>
+              <option value="">Select condition</option>
+              <option value="New">New</option>
+              <option value="Used">Used</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div>
+            <label for="manufacturer">VEHICLE MANUFACTURER *</label>
+            <select id="manufacturer" name="Vehicle Manufacturer" required>
+              <option value="">Select manufacturer</option>
+              <option value="Toyota">Toyota</option>
+              <option value="Honda">Honda</option>
+              <option value="Hyundai">Hyundai</option>
+              <option value="Nissan">Nissan</option>
+              <option value="Kia">Kia</option>
+              <option value="Ford">Ford</option>
+              <option value="Chevrolet">Chevrolet</option>
+              <option value="Mercedes-Benz">Mercedes-Benz</option>
+              <option value="Lexus">Lexus</option>
+              <option value="Dodge">Dodge</option>
+              <option value="Jeep">Jeep</option>
+              <option value="GMC">GMC</option>
+              <option value="BMW">BMW</option>
+              <option value="Volkswagen">Volkswagen</option>
+              <option value="Mazda">Mazda</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div>
+            <label for="vehicleModel">VEHICLE MODEL *</label>
+            <select id="vehicleModel" name="Vehicle Model" required disabled>
+              <option value="">Select manufacturer first</option>
+            </select>
+          </div>
+          <div>
+            <label for="vehicleYear">MODEL YEAR *</label>
+            <select id="vehicleYear" name="Vehicle Year" required>
+              <option value="">Select year</option>
+            </select>
+          </div>
+        </div>
+        <input type="hidden" id="vehicle" name="Vehicle Wanted" value="">
+        <div class="form-row">
+          <div>
+                      <label for="budget">YOUR BUDGET FOR THE VEHICLE *</label>
+            <select id="budget" name="Vehicle Budget" required disabled>
+              <option value="">Select vehicle condition first</option>
+            </select>
+            <p id="budgetMinimumNote" class="form-note" style="text-align:left; margin:7px 0 0;">Select New or Used to see the applicable budget ranges.</p>
+          </div>
+          <div><label for="delivery">DELIVERY PORT LOCATION IN GHANA *</label><select id="delivery" name="Delivery Location" required><option value="">Select location</option><option>Accra</option><option>Kumasi</option><option>Tema</option><option>Takoradi</option><option>Other</option></select></div>
+        </div>
+        <!-- PREFERRED VEHICLE COLOR -->
+        <div class="form-row">
+          <div>
+            <label for="vehicleColor">PREFERRED VEHICLE COLOR *</label>
+            <select id="vehicleColor" name="Preferred Vehicle Color" required>
+              <option value="">Select color</option>
+              <option value="Black">Black</option>
+              <option value="White">White</option>
+              <option value="Silver">Silver</option>
+              <option value="Gray">Gray</option>
+              <option value="Red">Red</option>
+              <option value="Blue">Blue</option>
+              <option value="Green">Green</option>
+              <option value="Brown">Brown</option>
+              <option value="Beige">Beige</option>
+              <option value="Gold">Gold</option>
+              <option value="Orange">Orange</option>
+              <option value="Yellow">Yellow</option>
+              <option value="Other">Other</option>
+              <option value="No Preference">No Preference</option>
+            </select>
+          </div>
+          <div id="colorOtherWrap" class="color-other-wrap">
+            <label for="vehicleColorOther">IF OTHER, PLEASE SPECIFY</label>
+            <input type="text" id="vehicleColorOther" name="Preferred Vehicle Color - Other" placeholder="Enter color">
+          </div>
+        </div>
+        <div><label for="timeline">WHEN DO YOU WANT IT?</label><select id="timeline" name="Timeline"><option value="">Select timeline</option><option>As soon as possible</option><option>Within 1-2 months</option><option>Within 3-6 months</option><option>Just getting a quote for now</option></select></div>
+        <div><label for="notes">ANYTHING ELSE WE SHOULD KNOW?</label><textarea id="notes" name="Notes" rows="4" placeholder="Questions or additional info..."></textarea></div>
+        <button type="submit" id="buyerSubmitBtn" class="gold-button" style="border:none; cursor:pointer; width:100%; text-align:center;">SUBMIT MY VEHICLE REQUEST</button>
+        <p id="quick-confirm-msg" class="quick-confirm">Request received — we have your details and will follow up shortly.</p>
+        <div id="request-receipt" class="receipt-box">
+          <h3>Your Request Copy</h3>
+          <ul id="receipt-list" class="receipt-list"></ul>
+        </div>
+        <p class="form-note">By submitting, you are requesting a quote. You are not committing to purchase until you approve your landed-cost quote.</p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer>
+  <img src="images/logo.png" alt="UpVee logo">
+  <p>UPVEE USA LLC | UPVEE GLOBAL LOGISTICS LTD</p>
+  <p>© <span id="year"></span> UpVee. All rights reserved.</p>
+</footer>
+<script src="js/main.js"></script>
+<script>
+  if (window.location.search.includes('submitted=true')) {
+    document.getElementById('buyerRequestForm').style.display = 'none';
+    document.getElementById('form-confirmation').style.display = 'block';
+  }
+  const vehicleModels = {"Toyota":["Corolla","Camry","RAV4","Highlander","4Runner","Tacoma","Tundra","Sienna","Avalon","Land Cruiser","Venza","Matrix","Yaris","Sequoia","C-HR"],"Honda":["Civic","Accord","CR-V","Pilot","Odyssey","HR-V","Fit","Ridgeline","Passport","Crosstour","Element","Insight","Civic Si","Clarity","Accord Crosstour"],"Hyundai":["Elantra","Sonata","Tucson","Santa Fe","Accent","Kona","Palisade","Venue","Veloster","Genesis (sedan)","Santa Fe Sport","Veracruz","Azera","Ioniq","Tiburon"],"Nissan":["Altima","Sentra","Rogue","Pathfinder","Maxima","Versa","Murano","Frontier","Armada","Kicks","Rogue Sport","Quest","Juke","Titan","Xterra"],"Kia":["Optima / K5","Forte","Sportage","Sorento","Rio","Soul","Telluride","Seltos","Sedona / Carnival","Cadenza","Niro","Spectra","Rondo","Stinger","Amanti"],"Ford":["F-150","Explorer","Escape","Edge","Fusion","Focus","Expedition","Ranger","Mustang","Transit","Taurus","Fiesta","EcoSport","Flex","Bronco Sport"],"Chevrolet":["Malibu","Equinox","Silverado 1500","Traverse","Tahoe","Cruze","Impala","Suburban","Trax","Colorado","Sonic","Spark","Blazer","Camaro","Avalanche"],"Mercedes-Benz":["C-Class (C300)","E-Class (E350)","GLE-Class (GLE 350)","GLC-Class (GLC 300)","CLA-Class (CLA 250)","GLA-Class (GLA 250)","S-Class (S550 / S560)","GLS-Class (GLS 450)","GLK-Class (GLK 350)","Sprinter","ML-Class (ML 350)","GL-Class (GL 450)","A-Class (A 220)","CLS-Class (CLS 550)","Metris"],"Lexus":["RX 350","ES 350","GX 460","NX 200t / NX 300","IS 250 / IS 300","LX 570","GS 350","UX 200","LS 460","RC 350","GX 470","RX 330","CT 200h","ES 300h","RX 450h"],"Dodge":["Charger","Challenger","Durango","Journey","Grand Caravan","Dart","Avenger","Caliber","Nitro","Magnum","Ram 1500 (pre-2011)","Neon","Dakota","Caravan","Stratus"],"Jeep":["Grand Cherokee","Wrangler","Cherokee","Compass","Renegade","Patriot","Gladiator","Liberty","Wagoneer","Commander","Grand Wagoneer","Wrangler Unlimited","Grand Cherokee L","Compass Sport","Wrangler JK"],"GMC":["Sierra 1500","Terrain","Acadia","Yukon","Yukon XL","Canyon","Savana","Envoy","Hummer EV","Sonoma","Sierra 2500HD","Acadia Denali","Terrain Denali","Yukon Denali","Envoy XL"],"BMW":["3 Series (328i / 330i)","X5","X3","5 Series (528i / 530i)","X1","X6","4 Series (428i / 430i)","7 Series (740i / 750i)","X4","2 Series (228i)","X7","6 Series (640i / 650i)","320i","X2","M3"],"Volkswagen":["Jetta","Passat","Tiguan","Atlas","Golf","Beetle","Touareg","CC","Taos","GTI","Atlas Cross Sport","Arteon","Routan","Rabbit","Eos"],"Mazda":["Mazda3","CX-5","Mazda6","CX-9","CX-30","CX-3","CX-7","Mazda5","Tribute","CX-50","Mazda2","MX-5 Miata","B-Series Pickup","Protegé","CX-90"]};
+  (function () {
+    var manufacturer = document.getElementById('manufacturer');
+    var modelSelect = document.getElementById('vehicleModel');
+    var yearSelect = document.getElementById('vehicleYear');
+    var combinedVehicle = document.getElementById('vehicle');
+    if (manufacturer && modelSelect) {
+      manufacturer.addEventListener('change', function () {
+        modelSelect.innerHTML = '<option value="">Select model</option>';
+        var selectedModels = vehicleModels[manufacturer.value] || [];
+        selectedModels.forEach(function (model) {
+          var option = document.createElement('option');
+          option.value = model;
+          option.textContent = model;
+          modelSelect.appendChild(option);
+        });
+        modelSelect.disabled = selectedModels.length === 0;
+        updateCombinedVehicle();
+      });
+    }
+    function updateCombinedVehicle() {
+      if (!combinedVehicle) return;
+      var year = yearSelect ? yearSelect.value : '';
+      var brand = manufacturer ? manufacturer.value : '';
+      var model = modelSelect ? modelSelect.value : '';
+      combinedVehicle.value = [year, brand, model].filter(Boolean).join(' ');
+    }
+    if (modelSelect) modelSelect.addEventListener('change', updateCombinedVehicle);
+    if (yearSelect) yearSelect.addEventListener('change', updateCombinedVehicle);
+    if (yearSelect) {
+      var currentYear = new Date().getFullYear();
+      for (var year = currentYear; year >= 2015; year--) {
+        var option = document.createElement('option');
+        option.value = String(year);
+        option.textContent = String(year);
+        yearSelect.appendChild(option);
+      }
+    }
+  })();
+  // Show/hide the optional custom color field and keep it required only when needed.
+  (function () {
+    var colorSelect = document.getElementById('vehicleColor');
+    var otherWrap = document.getElementById('colorOtherWrap');
+    var otherInput = document.getElementById('vehicleColorOther');
+    if (!colorSelect || !otherWrap || !otherInput) return;
+    function updateOtherColor() {
+      var show = colorSelect.value === 'Other';
+      otherWrap.style.display = show ? 'block' : 'none';
+      otherInput.required = show;
+      if (!show) otherInput.value = '';
+    }
+    colorSelect.addEventListener('change', updateOtherColor);
+    updateOtherColor();
+      })();
+
+  // Apply condition-specific budget ranges. The selected condition is included
+  // in the submitted request and the minimum is enforced by the available choices.
+  (function () {
+    var conditionSelect = document.getElementById('vehicleCondition');
+    var budgetSelect = document.getElementById('budget');
+    var minimumNote = document.getElementById('budgetMinimumNote');
+    if (!conditionSelect || !budgetSelect) return;
+    var budgetRanges = {
+      New: [
+        { value: '$25,000 - $30,000', label: '$25,000 - $30,000' },
+        { value: '$30,001 - $35,000', label: '$30,001 - $35,000' },
+        { value: '$35,001 - $40,000', label: '$35,001 - $40,000' },
+        { value: '$40,000+', label: '$40,000+' }
+      ],
+      Used: [
+        { value: '$10,000 - $15,000', label: '$10,000 - $15,000' },
+        { value: '$15,001 - $20,000', label: '$15,001 - $20,000' },
+        { value: '$20,001 - $30,000', label: '$20,001 - $30,000' },
+        { value: '$30,000+', label: '$30,000+' }
+      ]
+    };
+    function updateBudgetOptions() {
+      var condition = conditionSelect.value;
+      budgetSelect.innerHTML = '';
+      var prompt = document.createElement('option');
+      prompt.value = '';
+      prompt.textContent = condition ? 'Select budget range' : 'Select vehicle condition first';
+      budgetSelect.appendChild(prompt);
+      var ranges = budgetRanges[condition] || [];
+      ranges.forEach(function (range) {
+        var option = document.createElement('option');
+        option.value = range.value;
+        option.textContent = range.label;
+        budgetSelect.appendChild(option);
+      });
+      budgetSelect.disabled = ranges.length === 0;
+      if (minimumNote) {
+        minimumNote.textContent = condition === 'New'
+          ? 'Minimum budget for a new vehicle: $25,000 USD.'
+          : condition === 'Used'
+            ? 'Minimum budget for a used vehicle: $10,000 USD.'
+            : 'Select New or Used to see the applicable budget ranges.';
+      }
+    }
+    conditionSelect.addEventListener('change', updateBudgetOptions);
+    updateBudgetOptions();
+  })();
+
+  // Prepare a request summary and dynamic buyer confirmation text before submission.
+  (function () {
+    var form = document.getElementById('buyerRequestForm');
+    if (!form) return;
+    form.addEventListener('submit', function () {
+      var value = function (id) {
+        var el = document.getElementById(id);
+        return el ? el.value.trim() : '';
+      };
+      var vehicleColor = value('vehicleColor');
+      if (vehicleColor === 'Other' && value('vehicleColorOther')) {
+        vehicleColor += ' - ' + value('vehicleColorOther');
+      }
+      var details = [
+        'Thank you for submitting your vehicle request to UpVee USA & UpVee Global Logistics.',
+        '',
+        'Your request details:',
+        'Name: ' + value('name'),
+        'Email: ' + value('email'),
+        'WhatsApp: ' + value('whatsapp'),
+        'Vehicle condition: ' + value('vehicleCondition'),
+        'Manufacturer: ' + value('manufacturer'),
+        'Model: ' + value('vehicleModel'),
+        'Model year: ' + value('vehicleYear'),
+        'Vehicle budget: ' + value('budget'),
+        'Delivery location: ' + value('delivery'),
+        'Preferred color: ' + vehicleColor,
+        'Timeline: ' + value('timeline'),
+        'Additional notes: ' + value('notes'),
+        '',
+        'We will review your request and contact you about available sourcing options. No purchase is required unless you approve the landed-cost quote.'
+      ];
+      var autoReply = document.getElementById('autoresponseField');
+      if (autoReply) autoReply.value = details.join('\n');
+      var receipt = document.getElementById('request-receipt');
+      var receiptList = document.getElementById('receipt-list');
+      if (receipt && receiptList) {
+        var rows = [
+          ['Vehicle condition', value('vehicleCondition')],
+          ['Manufacturer', value('manufacturer')],
+          ['Model', value('vehicleModel')],
+          ['Model year', value('vehicleYear')],
+          ['Budget', value('budget')],
+          ['Delivery location', value('delivery')],
+          ['Preferred color', vehicleColor]
+        ];
+        receiptList.innerHTML = '';
+        rows.forEach(function (row) {
+          var li = document.createElement('li');
+          var strong = document.createElement('strong');
+          strong.textContent = row[0] + ': ';
+          li.appendChild(strong);
+          li.appendChild(document.createTextNode(row[1] || 'Not provided'));
+          receiptList.appendChild(li);
+        });
+        receipt.style.display = 'block';
+      }
+      var quickConfirm = document.getElementById('quick-confirm-msg');
+      if (quickConfirm) quickConfirm.style.display = 'block';
+    });
+  })();
+</script>
+</body>
+</html>

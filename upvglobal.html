@@ -1,0 +1,693 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UpVee Global Logistics | Global Operations</title>
+
+<style>
+:root {
+    --black: #101010;
+    --gold: #c9a34a;
+    --white: #ffffff;
+    --light: #f4f4f2;
+    --gray: #686868;
+    --dark-gray: #242424;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--black);
+    background: var(--white);
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* HEADER */
+
+.header {
+    background: var(--black);
+    color: var(--white);
+    border-bottom: 4px solid var(--gold);
+    padding: 38px 6%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.header-brand {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.brand-identity h1 {
+    color: var(--gold);
+    font-size: 58px;
+    letter-spacing: 2px;
+    margin: 0;
+    line-height: 1.1;
+}
+
+.brand-identity h2 {
+    color: var(--white);
+    font-size: 30px;
+    margin: 8px 0 0;
+}
+
+.brand-identity p {
+    color: var(--gold);
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin: 8px 0 0;
+}
+
+.header nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 38px;
+    border-top: 2px solid var(--gold);
+    padding-top: 20px;
+}
+
+.header nav a {
+    color: var(--white);
+    font-size: 15px;
+    font-weight: bold;
+    transition: color .2s ease;
+}
+
+.header nav a:hover {
+    color: var(--gold);
+}
+
+.header nav .contact-link {
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    padding: 9px 18px;
+}
+
+/* HERO */
+
+.hero {
+    background: var(--black);
+    color: var(--white);
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    margin-left: 8%;
+    padding: 85px 30px 85px 0;
+}
+
+.eyebrow {
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.12;
+    margin: 18px 0;
+}
+
+.hero p {
+    max-width: 680px;
+    color: #d0d0d0;
+    font-size: 18px;
+}
+
+.gold-button {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--black);
+    padding: 13px 25px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: background .2s ease;
+}
+
+.gold-button:hover {
+    background: #dfbd6d;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 80px 8%;
+}
+
+.section-heading {
+    max-width: 850px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    font-size: clamp(28px, 3vw, 40px);
+    line-height: 1.2;
+    margin: 0 0 18px;
+}
+
+.section-heading p {
+    color: var(--gray);
+    font-size: 17px;
+}
+
+/* INTRODUCTION */
+
+.introduction {
+    background: var(--white);
+    text-align: center;
+}
+
+.introduction-content {
+    max-width: 1050px;
+    margin: auto;
+}
+
+.introduction h2 {
+    font-size: clamp(28px, 3vw, 40px);
+    margin-bottom: 20px;
+}
+
+.introduction p {
+    color: var(--gray);
+    font-size: 17px;
+}
+
+/* OPERATIONS */
+
+.operations {
+    background: var(--light);
+}
+
+.operations-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.operation-card {
+    background: var(--white);
+    padding: 30px;
+    border: 1px solid #dededb;
+    border-bottom: 4px solid var(--gold);
+}
+
+.operation-card h3 {
+    font-size: 21px;
+    margin: 0 0 12px;
+}
+
+.operation-card p {
+    color: var(--gray);
+    margin: 0;
+}
+
+/* GLOBAL STRUCTURE */
+
+.structure {
+    background: var(--black);
+    color: var(--white);
+}
+
+.structure .section-heading h2 {
+    color: var(--gold);
+}
+
+.structure .section-heading p {
+    color: #d0d0d0;
+}
+
+.structure-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.structure-card {
+    background: var(--dark-gray);
+    border-bottom: 3px solid var(--gold);
+    padding: 30px;
+}
+
+.structure-card h3 {
+    color: var(--gold);
+    margin-top: 0;
+    font-size: 22px;
+}
+
+.structure-card p {
+    color: #d0d0d0;
+    margin-bottom: 0;
+}
+
+/* OPERATING PROCESS */
+
+.process {
+    background: var(--white);
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.process-step {
+    padding: 25px 18px;
+    background: var(--light);
+    border-top: 4px solid var(--gold);
+}
+
+.process-number {
+    color: var(--gold);
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.process-step h3 {
+    font-size: 18px;
+    margin: 8px 0;
+}
+
+.process-step p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+/* GOVERNANCE */
+
+.governance {
+    background: var(--light);
+}
+
+.governance-content {
+    max-width: 1050px;
+    margin: auto;
+    text-align: center;
+}
+
+.governance-content h2 {
+    font-size: clamp(28px, 3vw, 40px);
+}
+
+.governance-content p {
+    color: var(--gray);
+    font-size: 17px;
+}
+
+/* COMMERCIAL ENGAGEMENT */
+
+.engagement {
+    background: var(--black);
+    color: var(--white);
+    text-align: center;
+}
+
+.engagement h2 {
+    color: var(--gold);
+    font-size: clamp(28px, 3vw, 40px);
+}
+
+.engagement p {
+    max-width: 850px;
+    margin: 0 auto;
+    color: #d0d0d0;
+    font-size: 17px;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--black);
+    color: #ccc;
+    text-align: center;
+    padding: 28px 6%;
+    font-size: 13px;
+    border-top: 1px solid var(--gold);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .brand-identity h1 {
+        font-size: 46px;
+    }
+
+    .operations-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    .header {
+        padding: 28px 6%;
+    }
+
+    .header-brand {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .brand-identity h1 {
+        font-size: 38px;
+    }
+
+    .brand-identity h2 {
+        font-size: 23px;
+    }
+
+    .brand-identity p {
+        font-size: 15px;
+        letter-spacing: 3px;
+    }
+
+    .header nav {
+        gap: 18px;
+    }
+
+    .header nav a {
+        font-size: 13px;
+    }
+
+    .hero-content {
+        margin-left: 6%;
+        padding: 65px 6% 65px 0;
+    }
+
+    section {
+        padding: 60px 6%;
+    }
+
+    .operations-grid,
+    .structure-grid,
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="header-brand">
+        <div class="brand-identity">
+            <h1>UPVEE</h1>
+            <h2>Global Logistics Ltd.</h2>
+            <p>USA • GHANA</p>
+        </div>
+    </div>
+
+ <nav class="main-nav" aria-label="Main navigation">
+  <a href="index.html">Home</a>
+  <a href="trade.html">Vortex Model</a>
+  <a href="pilot.html">Commercial Pilot</a>
+  <a href="about.html">About Us</a>
+  <a href="buyers.html">Buyers</a>
+  <a href="investors.html" class="investor-link">Investors</a>
+  <a href="mailto:info@upveeusa.com" class="contact-link">
+    Contact
+  </a>
+</nav>
+</header>
+
+<main>
+
+    
+    
+<section class="hero">
+    <div class="hero-content">
+        <div class="eyebrow">International Automotive LoGISTICS MODULES</div>
+        <h1>Global  Logistics Ltd.</h1>
+        <p><strong>A Dedicated Ghana Operations Partner</strong></p>
+
+        <p>
+        
+        <p>
+            Connecting United States vehicle sourcing, international
+            transportation, and Ghana-based distribution through a
+            coordinated cross-border operating structure.
+        </p>
+        <a href="#operations" class="gold-button">Explore Global Operations</a>
+    </div>
+</section>
+    
+<img src="images/vortexmodel.jpg"
+       alt="The Vortex Model"
+       class="vortex-model-image">  
+    
+<section class="introduction">
+    <div class="introduction-content">
+        <h2>A Coordinated Two-Country Operating Model</h2>
+        <p>
+            UpVee Global Logistics operates through a coordinated
+            United States and Ghana structure designed to manage
+            the movement of selected vehicles across international
+            supply-chain channels.
+        </p>
+        <p>
+            The operating model connects vehicle procurement,
+            domestic transportation, export preparation, ocean
+            shipping, destination coordination, and distribution
+            into an organized commercial process.
+        </p>
+    </div>
+</section>
+<section class="market-link-section">
+    <h2>Ghana Automotive Market Data</h2>
+    <p>
+        Explore market information and statistics relevant to
+        the Ghanaian automotive sector.
+    </p>
+    <a href="market data.html" class="gold-button">
+        View Market Data
+    </a>
+</section>
+
+<section class="operations" id="operations">
+    <div class="section-heading">
+        <h2>Global Operational Responsibilities</h2>
+        <p>
+            The global operating structure coordinates the major
+            stages involved in moving vehicles from acquisition
+            through international delivery.
+        </p>
+    </div>
+
+    <div class="operations-grid">
+        <div class="operation-card">
+            <h3>Vehicle Procurement</h3>
+            <p>
+                Identification, evaluation, and acquisition of
+                selected vehicles through approved sourcing channels
+                in the United States.
+            </p>
+        </div>
+
+        <div class="operation-card">
+            <h3>Domestic Transportation</h3>
+            <p>
+                Coordination of vehicle movement from acquisition
+                locations to designated preparation and export
+                facilities.
+            </p>
+        </div>
+
+        <div class="operation-card">
+            <h3>Export Coordination</h3>
+            <p>
+                Organization of export documentation, shipment
+                preparation, and coordination with relevant
+                service providers.
+            </p>
+        </div>
+
+        <div class="operation-card">
+            <h3>Ocean Transportation</h3>
+            <p>
+                Coordination with ocean carriers and shipping
+                partners for international vehicle transportation.
+            </p>
+        </div>
+
+        <div class="operation-card">
+            <h3>Destination Coordination</h3>
+            <p>
+                Communication and operational coordination with
+                the Ghana-based team for arrival and destination
+                handling.
+            </p>
+        </div>
+
+        <div class="operation-card">
+            <h3>Distribution Coordination</h3>
+            <p>
+                Support for the controlled movement of vehicles
+                into the Ghanaian market through established
+                distribution relationships.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="structure">
+    <div class="section-heading">
+        <h2>The Two-Country Operating Structure</h2>
+        <p>
+            Each operating location has defined responsibilities
+            within the overall international supply-chain process.
+        </p>
+    </div>
+
+    <div class="structure-grid">
+        <div class="structure-card">
+            <h3>United States Operations</h3>
+            <p>
+                UpVee USA LLC coordinates vehicle sourcing,
+                acquisition, domestic transportation, export
+                preparation, documentation, and outbound
+                international shipping arrangements.
+            </p>
+        </div>
+
+        <div class="structure-card">
+            <h3>Ghana Operations</h3>
+            <p>
+                UpVee Global Logistics Ltd. coordinates destination
+                operations, port-related activities, regulatory
+                processes, vehicle custody, and distribution
+                coordination within Ghana.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="process">
+    <div class="section-heading">
+        <h2>International Operating Sequence</h2>
+        <p>
+            The operating process follows a coordinated sequence
+            from United States acquisition to Ghanaian distribution.
+        </p>
+    </div>
+
+    <div class="process-grid">
+        <div class="process-step">
+            <div class="process-number">01</div>
+            <h3>Acquisition</h3>
+            <p>Selected vehicles are sourced and acquired in the United States.</p>
+        </div>
+
+        <div class="process-step">
+            <div class="process-number">02</div>
+            <h3>Preparation</h3>
+            <p>Vehicles and required export documentation are prepared for shipment.</p>
+        </div>
+
+        <div class="process-step">
+            <div class="process-number">03</div>
+            <h3>Export & Shipping</h3>
+            <p>Vehicles enter the international transportation process.</p>
+        </div>
+
+        <div class="process-step">
+            <div class="process-number">04</div>
+            <h3>Ghana Arrival</h3>
+            <p>Destination operations coordinate arrival, clearance, and custody.</p>
+        </div>
+
+        <div class="process-step">
+            <div class="process-number">05</div>
+            <h3>Distribution</h3>
+            <p>Vehicles proceed through the controlled distribution process.</p>
+        </div>
+    </div>
+</section>
+
+<section class="governance">
+    <div class="governance-content">
+        <h2>Operational Coordination & Accountability</h2>
+        <p>
+            The global structure is designed to maintain continuity
+            between acquisition, transportation, export, shipping,
+            and destination operations. Defined responsibilities
+            and coordinated documentation support visibility
+            throughout the vehicle movement process.
+        </p>
+        <p>
+            The objective is to establish an organized operating
+            framework that can be evaluated through actual shipment
+            activity and developed through measured commercial
+            implementation.
+        </p>
+    </div>
+</section>
+
+<section class="engagement" id="engagement">
+    <h2>Commercial Engagement</h2>
+    <p>
+        UpVee welcomes discussions with automotive suppliers,
+        logistics providers, shipping companies, distributors,
+        and organizations interested in the development of
+        coordinated United States–Ghana automotive supply-chain
+        relationships.
+    </p>
+    <a href="ghana-operations.html" class="gold-button">
+        Explore Ghana Operations
+    </a>
+</section>
+
+</main>
+
+<footer>
+    <p>© UpVee USA LLC | UpVee Global Logistics Ltd.</p>
+    <p>United States • Ghana | International Automotive Supply Chain</p>
+</footer>
+
+</body>
+</html>
+

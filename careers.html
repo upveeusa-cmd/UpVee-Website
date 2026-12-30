@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Careers at UpVee USA LLC & UpVee Global Logistics Ltd. Join the team coordinating vehicle imports from the USA to Ghana.">
+  <title>Careers | UpVee USA - Ghana</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .careers-banner { width: 100%; line-height: 0; background: #101010; }
+    .careers-banner img { width: 100%; height: auto; object-fit: contain; object-position: center; display: block; }
+    .careers-hero { padding: 72px 8% 60px; background: #101010; color: #ffffff; text-align: center; }
+    .careers-hero h1 { max-width: 820px; margin: 14px auto 16px; font-size: 42px; line-height: 1.15; }
+    .careers-hero p { max-width: 700px; margin: 0 auto 18px; color: #d6d6d6; font-size: 17px; line-height: 1.7; }
+    .careers-hero .hero-note { margin-top: 18px; color: #c9a34a; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; }
+    .careers-intro { padding: 70px 8% 20px; background: #ffffff; text-align: center; }
+    .careers-intro-inner { max-width: 760px; margin: 0 auto; }
+    .careers-intro h2 { margin: 10px 0 12px; }
+    .careers-intro p { color: #686868; line-height: 1.7; }
+    .jobs-grid { padding: 40px 8% 70px; background: #ffffff; }
+    .jobs-wrap { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .job-card { padding: 28px; background: #f4f4f2; border-top: 3px solid #c9a34a; }
+    .job-card span { display: inline-block; margin-bottom: 12px; color: #b18a34; font-size: 12px; font-weight: 700; letter-spacing: 2px; }
+    .job-card h3 { margin: 0 0 6px; font-size: 20px; line-height: 1.3; }
+    .job-card .job-meta { margin: 0 0 14px; color: #888; font-size: 13px; font-weight: 700; letter-spacing: 0.5px; }
+    .job-card p { margin: 0 0 14px; color: #555; font-size: 14px; line-height: 1.7; }
+    .job-card ul { margin: 0 0 18px; padding-left: 18px; color: #555; font-size: 14px; line-height: 1.7; }
+    .job-card li { margin-bottom: 6px; }
+    .job-card h4 { margin: 18px 0 8px; font-size: 14px; color: #101010; letter-spacing: 0.5px; }
+    .job-card .apply-link { color: #b18a34; font-size: 13px; font-weight: 700; letter-spacing: 1px; text-decoration: none; }
+    .job-card details { margin-top: 18px; }
+    .job-card summary { cursor: pointer; color: #101010; font-size: 13px; font-weight: 700; letter-spacing: 1px; list-style: none; }
+    .job-card summary::-webkit-details-marker { display: none; }
+    .job-card .details-content { margin-top: 18px; padding-top: 18px; border-top: 1px solid #ddd; }
+    .why-upvee { padding: 64px 8%; background: #f4f4f2; }
+    .why-inner { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    .why-inner h2 { margin: 10px 0 14px; }
+    .why-inner p, .why-inner li { color: #444; font-size: 15px; line-height: 1.7; }
+    .why-inner ul { margin: 16px 0 0; padding-left: 18px; }
+    .why-inner li { margin-bottom: 10px; }
+    .trust-box { padding: 26px; background: #ffffff; border-top: 3px solid #c9a34a; }
+    .trust-box h3 { margin: 0 0 10px; }
+    .careers-form-section { display: none; padding: 34px 24px; margin-top: 24px; background: #101010; color: #fff; box-sizing: border-box; }
+    .careers-form-wrap { max-width: 760px; margin: 0 auto; }
+    .careers-form-wrap h2 { margin: 10px 0 12px; text-align: center; }
+    .careers-form-wrap > p { color: #d6d6d6; text-align: center; line-height: 1.7; margin-bottom: 32px; }
+    .careers-form { display: grid; gap: 16px; }
+    .careers-form label { display: block; margin-bottom: 6px; font-size: 13px; font-weight: 700; letter-spacing: 1px; color: #c9a34a; }
+    .careers-form input, .careers-form select, .careers-form textarea { width: 100%; padding: 14px; border: 1px solid #333; background: #1c1c1c; color: #fff; font-size: 15px; box-sizing: border-box; }
+    .careers-form input::placeholder, .careers-form textarea::placeholder { color: #888; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-note { text-align: center; color: #aaa; font-size: 13px; line-height: 1.6; margin-top: 6px; }
+    .quick-confirm { display: none; text-align: center; color: #4ade80; font-size: 14px; font-weight: 600; margin-top: 4px; }
+    .confirmation-box { display: none; padding: 28px; background: #1c1c1c; border-top: 3px solid #c9a34a; text-align: center; margin-bottom: 24px; }
+    .confirmation-box h3 { margin: 0 0 10px; color: #c9a34a; font-size: 20px; }
+    .confirmation-box p { margin: 0; color: #d6d6d6; font-size: 15px; line-height: 1.7; }
+    @media (max-width: 900px) {
+      .jobs-wrap { grid-template-columns: 1fr; }
+      .why-inner { grid-template-columns: 1fr; }
+      .careers-hero h1 { font-size: 32px; }
+    }
+    @media (max-width: 560px) {
+      .form-row { grid-template-columns: 1fr; }
+      .careers-hero, .careers-intro, .jobs-grid, .why-upvee, .careers-form-section { padding-left: 6%; padding-right: 6%; }
+    }
+  </style>
+</head>
+<body>
+<header class="header">
+  <div class="header-brand">
+    <a href="index.html" class="brand"><img src="images/logo.png" alt="UpVee Gold Globe Logo"></a>
+    <div class="brand-identity">
+      <h1>UPVEE USA LLC</h1>
+      <h2><a href="upvglobal.html">UPVEE GLOBAL LOGISTICS LTD.</a></h2>
+      <p>UNITED STATES • GHANA</p>
+    </div>
+  </div>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="trade.html">Vortex Model</a>
+    <a href="pilot.html">Commercial Pilot</a>
+    <a href="about.html">About Us</a>
+    <a href="buyers.html">Buyers</a>
+    <a href="careers.html">Careers</a>
+    <a href="investors.html" class="investor-link">Investors</a>
+    <a href="mailto:info@upveeusa.com" class="contact-link">Contact</a>
+  </nav>
+</header>
+<main>
+  <div class="careers-banner">
+    <img src="images/import.jpg" alt="Build your career with UpVee USA to Ghana">
+  </div>
+  <section class="careers-hero">
+    <p class="eyebrow">UNITED STATES • GHANA</p>
+    <h1>Build With UpVee.</h1>
+    <p>UpVee USA LLC is a Georgia-based vehicle procurement and international logistics coordination company connecting U.S. vehicle sourcing with customers in Ghana.</p>
+    <a href="#job-opportunities" class="gold-button">APPLY NOW</a>
+    <p class="hero-note">UPVEE USA • UPVEE GLOBAL LOGISTICS</p>
+  </section>
+
+  <section class="careers-intro">
+    <div class="careers-intro-inner">
+      <p class="eyebrow dark">NOW HIRING</p>
+      <h2>Four Roles. One Mission.</h2>
+      <p>Select a role to view full details. Applications: info@upveeusa.com</p>
+    </div>
+  </section>
+
+  <section class="jobs-grid" id="job-opportunities">
+    <div class="jobs-wrap">
+
+      <!-- POSITION 01 -->
+      <article class="job-card" id="job-operations-manager">
+        <span>POSITION 01 • GEORGIA, USA</span>
+        <h3>Logistics &amp; Operations Manager</h3>
+        <p class="job-meta">GEORGIA, UNITED STATES • FULL-TIME • $103,000–$112,000 / YEAR</p>
+        <p>International Vehicle Procurement &amp; Ocean Freight Operations. Oversee logistics, procedures, service-provider relationships, and U.S. to Ghana shipment operations.</p>
+        <details>
+          <summary>VIEW FULL DETAILS +</summary>
+          <div class="details-content">
+            <p>UpVee USA LLC is a Georgia-based vehicle procurement and international logistics coordination company connecting U.S. vehicle sourcing with customers in Ghana. The company coordinates vehicle procurement, U.S. inland transportation, international ocean shipping, and Ghana-side customs clearance and delivery through appropriate service providers.</p>
+            <p>UpVee USA is seeking an experienced Logistics &amp; Operations Manager to oversee and coordinate the company's logistics activities, operational procedures, service-provider relationships, and international shipment operations between the United States and Ghana.</p>
+            <h4>KEY RESPONSIBILITIES</h4>
+            <ul>
+              <li>Manage and coordinate daily logistics and operational activities.</li>
+              <li>Oversee vehicle procurement coordination and related transportation arrangements.</li>
+              <li>Coordinate U.S. inland transportation, vehicle delivery to ports, and international ocean freight activities.</li>
+              <li>Manage relationships and operational communications with trucking companies, freight forwarders, shipping providers, and Ghana-side service partners.</li>
+              <li>Coordinate shipment documentation, export requirements, customs-clearance activities, and delivery milestones through authorized service providers.</li>
+              <li>Monitor shipment schedules, operational costs, service-provider performance, and delivery progress.</li>
+              <li>Establish and maintain operational procedures, internal controls, and performance standards.</li>
+              <li>Oversee operational recordkeeping, financial documentation, and reporting.</li>
+              <li>Utilize UpVee's VLAS operating system to monitor shipments, maintain documentation, track milestones, and support operational audits.</li>
+              <li>Identify operational risks, resolve service issues, and report performance and recommendations to executive management.</li>
+            </ul>
+            <h4>QUALIFICATIONS</h4>
+            <ul>
+              <li>Bachelor's degree in Logistics, Supply Chain Management, Business Administration, or a related field preferred.</li>
+              <li>Significant professional experience in logistics management, freight forwarding, transportation, or international shipping operations.</li>
+              <li>Strong understanding of U.S. inland transportation and international ocean freight operations.</li>
+              <li>Experience coordinating international service providers and cross-border shipments.</li>
+              <li>Demonstrated leadership, organizational, problem-solving, and communication skills.</li>
+              <li>Proficiency in operational reporting, Microsoft Office, and logistics management systems.</li>
+              <li>Experience with vehicle transportation and international vehicle imports is an advantage.</li>
+            </ul>
+            <p><strong>Ideal Candidate:</strong> A results-oriented logistics professional with the leadership and operational experience to manage complex transportation activities, coordinate international service providers, and help build an efficient and accountable logistics operation.</p>
+            <p>UpVee USA LLC is an equal opportunity employer.</p>
+            <a href="#apply-now" class="apply-link" onclick="return selectJob('Logistics & Operations Manager', this)">APPLY FOR THIS ROLE →</a>
+          </div>
+        </details>
+      </article>
+
+      <!-- POSITION 02 -->
+      <article class="job-card" id="job-booking-agent">
+        <span>POSITION 02 • GEORGIA, USA</span>
+        <h3>Booking Agent</h3>
+        <p class="job-meta">GEORGIA, UNITED STATES • FULL-TIME • $50,000–$54,000 / YEAR DOE</p>
+        <p>Inland Transportation &amp; International Ocean Freight. Manage U.S. inland bookings and ocean freight reservations.</p>
+        <details>
+          <summary>VIEW FULL DETAILS +</summary>
+          <div class="details-content">
+            <p>UpVee USA LLC is a Georgia-based vehicle procurement and international logistics coordination company connecting U.S. vehicle sourcing with customers in Ghana. Our operations coordinate inland transportation, international ocean shipping, and Ghana-side clearance and delivery through appropriate service providers.</p>
+            <p>We are seeking a dependable and organized Booking Agent to manage transportation booking activities for UpVee’s vehicle procurement and international shipping operations. This position will coordinate both U.S. inland transportation bookings and international ocean freight reservations.</p>
+            <h4>KEY RESPONSIBILITIES</h4>
+            <ul>
+              <li>Receive and process inland transportation and ocean freight booking requests.</li>
+              <li>Coordinate U.S. trucking arrangements for vehicle pickups and transportation to designated ports or shipping facilities.</li>
+              <li>Obtain and coordinate ocean freight bookings with shipping lines and freight service providers.</li>
+              <li>Monitor vessel availability, sailing schedules, booking deadlines, and shipment requirements.</li>
+              <li>Obtain booking confirmations and maintain accurate transportation and shipping records.</li>
+              <li>Communicate booking confirmations, schedules, changes, and shipment updates to relevant personnel.</li>
+              <li>Coordinate with the Operations Manager, customs coordination personnel, and Ghana-side partners.</li>
+              <li>Record booking information, documents, and operational milestones in UpVee’s VLAS operating system.</li>
+              <li>Identify scheduling conflicts, booking discrepancies, and transportation delays and report them promptly.</li>
+            </ul>
+            <h4>QUALIFICATIONS</h4>
+            <ul>
+              <li>Experience in transportation coordination, freight booking, logistics, or shipping operations.</li>
+              <li>Familiarity with U.S. inland trucking and international ocean freight processes.</li>
+              <li>Strong communication, organization, and scheduling skills.</li>
+              <li>Ability to coordinate with trucking companies, freight forwarders, shipping lines, and other service providers.</li>
+              <li>Computer proficiency, including Microsoft Office and logistics or booking systems.</li>
+              <li>Ability to manage multiple bookings and meet operational deadlines.</li>
+            </ul>
+            <p><strong>Ideal Candidate:</strong> A detail-oriented professional who can manage transportation and ocean freight reservations, maintain accurate records, and coordinate effectively with domestic and international service providers.</p>
+            <p>UpVee USA LLC is an equal opportunity employer.</p>
+            <a href="#apply-now" class="apply-link" onclick="return selectJob('Booking Agent', this)">APPLY FOR THIS ROLE →</a>
+          </div>
+        </details>
+      </article>
+
+      <!-- POSITION 03 -->
+      <article class="job-card" id="job-clearance-agent">
+        <span>POSITION 03 • U.S. &amp; GHANA</span>
+        <h3>Customs Clearance Coordination Agent</h3>
+        <p class="job-meta">GEORGIA, UNITED STATES • FULL-TIME • $47,000–$56,000 / YEAR • INTERMEDIATE LEVEL</p>
+        <p>Coordinate U.S. export and Ghana import clearance documentation with licensed service providers.</p>
+        <details>
+          <summary>VIEW FULL DETAILS +</summary>
+          <div class="details-content">
+            <p>UpVee USA LLC is a Georgia-based vehicle procurement and international logistics coordination company connecting U.S. vehicle sourcing with customers in Ghana. UpVee coordinates U.S. inland transportation, ocean shipping, and Ghana-side clearance and delivery through appropriate service providers.</p>
+            <p>We are seeking an organized, detail-oriented professional to coordinate customs-related documentation and clearance activities for vehicle shipments moving between the United States and Ghana.</p>
+            <h4>KEY RESPONSIBILITIES</h4>
+            <ul>
+              <li>Coordinate U.S. export and Ghana import clearance activities with appropriately licensed service providers.</li>
+              <li>Liaise with customs brokers, Ghana clearing agents, ocean freight providers, and internal operations personnel.</li>
+              <li>Coordinate and review shipping, vehicle ownership, export, and import documentation.</li>
+              <li>Monitor customs processing, assessments, duties, taxes, cargo release, and shipment progress.</li>
+              <li>Track shipment milestones and maintain accurate records in UpVee’s VLAS operating system.</li>
+              <li>Identify and report documentation discrepancies, compliance concerns, and operational delays.</li>
+            </ul>
+            <h4>QUALIFICATIONS</h4>
+            <ul>
+              <li>Intermediate-level experience in international shipping, customs documentation, freight forwarding, or clearance coordination.</li>
+              <li>Working familiarity with U.S. export and Ghana import procedures.</li>
+              <li>Strong organization, communication, follow-up, and recordkeeping skills.</li>
+              <li>Ability to coordinate effectively with service providers.</li>
+              <li>Experience with vehicle imports, port operations, and logistics software is an advantage.</li>
+            </ul>
+            <p><strong>Important Role Clarification:</strong> This is a logistics coordination position. UpVee USA LLC does not represent itself as a licensed customs brokerage or customs clearing agency. Customs brokerage and statutory clearance functions will be performed by appropriately licensed and authorized service providers. The agent will coordinate these activities as part of UpVee’s operations.</p>
+            <p>UpVee USA LLC is an equal opportunity employer.</p>
+            <a href="#apply-now" class="apply-link" onclick="return selectJob('Customs Clearance Coordination Agent', this)">APPLY FOR THIS ROLE →</a>
+          </div>
+        </details>
+      </article>
+
+      <!-- POSITION 04 -->
+      <article class="job-card" id="job-sales-ghana">
+        <span>POSITION 04 • GHANA</span>
+        <h3>Sales &amp; Marketing Representative (Ghana)</h3>
+        <p class="job-meta">GHANA • FULL-TIME • GH₵3,000 MIN – GH₵4,500 MAX / MONTH DOE + PERFORMANCE COMMISSION</p>
+        <p>International Vehicle Procurement &amp; Ocean Freight. Expand UpVee’s customer base in Ghana through sales, marketing, and business development.</p>
+        <details>
+          <summary>VIEW FULL DETAILS +</summary>
+          <div class="details-content">
+            <p>UpVee USA LLC is a Georgia-based vehicle procurement and international logistics coordination company connecting U.S. vehicle sourcing with customers in Ghana. Our customer-driven business model coordinates vehicle procurement, U.S. inland transportation, ocean shipping, and Ghana-side clearance and delivery through appropriate service providers.</p>
+            <p>We are seeking a motivated Sales &amp; Marketing Representative based in Ghana to help expand our customer base, promote our services, and develop new business opportunities.</p>
+            <h4>SALES &amp; CUSTOMER ACQUISITION</h4>
+            <ul>
+              <li>Identify and develop prospective customers in Ghana and other target markets.</li>
+              <li>Generate qualified leads for vehicle procurement and international shipping services.</li>
+              <li>Explain UpVee’s business model and customer-request process.</li>
+              <li>Follow up on inquiries and develop prospective customers into active business opportunities.</li>
+            </ul>
+            <h4>MARKETING &amp; PROMOTION</h4>
+            <ul>
+              <li>Promote UpVee’s services through digital marketing and social media.</li>
+              <li>Develop and distribute promotional materials and advertisements.</li>
+              <li>Promote the company website and customer inquiry platform.</li>
+              <li>Identify effective marketing opportunities and customer outreach channels.</li>
+            </ul>
+            <h4>BUSINESS DEVELOPMENT</h4>
+            <ul>
+              <li>Establish relationships with businesses, vehicle importers, and prospective commercial shipping customers.</li>
+              <li>Identify opportunities to expand UpVee’s ocean freight business.</li>
+              <li>Maintain customer relationships and encourage repeat business.</li>
+            </ul>
+            <h4>VLAS &amp; SALES REPORTING</h4>
+            <ul>
+              <li>Record customer inquiries and sales leads in UpVee’s VLAS operating system.</li>
+              <li>Track customer follow-ups and business development activities.</li>
+              <li>Provide regular sales and marketing performance reports to management.</li>
+            </ul>
+            <h4>QUALIFICATIONS</h4>
+            <ul>
+              <li>2–3 years of experience in sales, marketing, or business development.</li>
+              <li>Strong communication, presentation, and negotiation skills.</li>
+              <li>Experience in logistics, ocean freight, automotive, or international trade preferred.</li>
+              <li>Familiarity with digital marketing and social media platforms.</li>
+              <li>Proficiency in Microsoft Office and customer relationship management tools.</li>
+              <li>Ability to work independently and meet established business development objectives.</li>
+            </ul>
+            <p><strong>Ideal Candidate:</strong> A self-motivated professional who understands customer acquisition, enjoys developing business relationships, and can turn marketing opportunities into measurable sales results.</p>
+            <p><strong>Compensation:</strong> Base Salary: GH₵3,000 minimum – GH₵4,500 maximum per month, depending on experience (Max GH₵54,000 annually) + Performance-based sales commissions.</p>
+            <p>UpVee USA LLC is an equal opportunity employer.</p>
+            <a href="#apply-now" class="apply-link" onclick="return selectJob('Sales & Marketing Representative (Ghana)', this)">APPLY FOR THIS ROLE →</a>
+          </div>
+        </details>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="why-upvee">
+    <div class="why-inner">
+      <div>
+        <p class="eyebrow dark">WHY UPVEE</p>
+        <h2>Why Build With Us?</h2>
+        <p>You are not joining a desk job. You are joining a build-out — USA to Ghana, with systems, partners, and real shipments.</p>
+        <ul>
+          <li><strong>Clear process</strong> — VORTEX™ / VLAS™ workflow, not guesswork</li>
+          <li><strong>Real impact</strong> — Your work moves vehicles to real buyers</li>
+          <li><strong>Growth path</strong> — Early team = early leadership</li>
+        </ul>
+      </div>
+      <div class="trust-box">
+        <h3>What We Look For</h3>
+        <p>Organized. Responsive. Honest. Comfortable on WhatsApp, email, and phone. You do not need to know everything about shipping — we will train on our process. You do need to follow through.</p>
+        <p style="margin-top:14px;"><strong>Show up.<br>Follow through.<br>Communicate clearly.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="careers-form-section" id="apply-now">
+    <div class="careers-form-wrap">
+      <p class="eyebrow">APPLY HERE</p>
+      <h2>Apply For A Position</h2>
+      <p>Tell us which role you want and why you are a fit. We will review and reach out via WhatsApp or email. Applications also accepted at info@upveeusa.com.</p>
+      <div id="form-confirmation" class="confirmation-box">
+        <h3>Application Received</h3>
+        <p>Thank you for applying to UpVee USA &amp; UpVee Global Logistics. We have received your application and will reach out if your experience is a fit for the role.</p>
+      </div>
+      <form id="careerForm" class="careers-form" action="https://formsubmit.co/info@upveeusa.com" method="POST">
+        <input type="hidden" name="_subject" value="New UpVee Careers Application">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://www.upveeusa.com/careers.html?submitted=true#apply-now">
+        <div class="form-row">
+          <div><label for="name">YOUR NAME *</label><input type="text" id="name" name="Name" placeholder="Full name" required></div>
+          <div><label for="email">EMAIL ADDRESS *</label><input type="email" id="email" name="email" placeholder="you@example.com" required></div>
+        </div>
+        <div class="form-row">
+          <div><label for="whatsapp">WHATSAPP NUMBER *</label><input type="tel" id="whatsapp" name="WhatsApp" placeholder="+233 ... / +1 ..." required></div>
+          <div><label for="location">YOUR LOCATION *</label><input type="text" id="location" name="Location" placeholder="City, Country" required></div>
+        </div>
+        <div><label for="position">POSITION APPLYING FOR *</label>
+          <select id="position" name="Position Applying For" required>
+            <option value="">Select position</option>
+            <option value="Logistics & Operations Manager">Logistics &amp; Operations Manager</option>
+            <option value="Booking Agent">Booking Agent</option>
+            <option value="Customs Clearance Coordination Agent">Customs Clearance Coordination Agent</option>
+            <option value="Sales & Marketing Representative (Ghana)">Sales &amp; Marketing Representative (Ghana)</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div><label for="experience">YEARS OF EXPERIENCE</label><select id="experience" name="Years of Experience"><option value="">Select</option><option>0-1 years</option><option>1-3 years</option><option>3-5 years</option><option>5+ years</option></select></div>
+          <div><label for="availability">AVAILABILITY</label><select id="availability" name="Availability"><option value="">Select</option><option>Immediately</option><option>Within 2 weeks</option><option>Within 1 month</option><option>1+ months</option></select></div>
+        </div>
+        <div><label for="resume">LINK TO RESUME / CV (Google Drive, LinkedIn, etc.)</label><input type="text" id="resume" name="Resume Link" placeholder="Paste link here"></div>
+        <div><label for="message">WHY ARE YOU A FIT FOR THIS ROLE? *</label><textarea id="message" name="Why Are You A Fit?" rows="4" placeholder="Tell us about your experience, skills, and why UpVee..." required></textarea></div>
+        <button type="submit" id="careerSubmitBtn" class="gold-button" style="border:none; cursor:pointer; width:100%; text-align:center;">SUBMIT MY APPLICATION</button>
+        <p id="quick-confirm-msg" class="quick-confirm">Application received — we will review and follow up shortly.</p>
+        <p class="form-note">By submitting, you are applying for consideration. This is not a guarantee of employment. UpVee is an equal opportunity employer.</p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer>
+  <img src="images/logo.png" alt="UpVee logo">
+  <p>UPVEE USA LLC | UPVEE GLOBAL LOGISTICS LTD</p>
+  <p>© <span id="year"></span> UpVee. All rights reserved.</p>
+</footer>
+<script src="js/main.js"></script>
+<script>
+  var applicationSection = document.getElementById('apply-now');
+  var careerForm = document.getElementById('careerForm');
+  var formConfirmation = document.getElementById('form-confirmation');
+
+  function selectJob(role, applyLink) {
+    var select = document.getElementById('position');
+    var jobCard = applyLink ? applyLink.closest('.job-card') : null;
+    var jobDetails = applyLink ? applyLink.closest('details') : null;
+
+    if (select) select.value = role;
+
+    if (applicationSection && jobCard && jobDetails) {
+      jobDetails.appendChild(applicationSection);
+      applicationSection.style.display = 'block';
+      applicationSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    return false;
+  }
+
+  if (window.location.search.includes('submitted=true')) {
+    if (applicationSection) applicationSection.style.display = 'block';
+    if (careerForm) careerForm.style.display = 'none';
+    if (formConfirmation) formConfirmation.style.display = 'block';
+  }
+
+  if (careerForm) {
+    careerForm.addEventListener('submit', function() {
+      var msg = document.getElementById('quick-confirm-msg');
+      var btn = document.getElementById('careerSubmitBtn');
+      if (msg) msg.style.display = 'block';
+      if (btn) btn.textContent = 'Application Sent';
+    });
+  }
+</script>
+</body>
+</html>
